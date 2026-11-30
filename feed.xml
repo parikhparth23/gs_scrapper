@@ -8,61 +8,54 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>gu</language>
-    <lastBuildDate>Mon, 30 Nov 2026 02:12:11 +0000</lastBuildDate>
-    <item>
-      <title>અમદાવાદ: AMCના 9 પ્લોટમાંથી માત્ર 3નું જ થયું વેચાણ, 6 પ્લોટ માટે ખરીદદાર જ ન મળ્યા, કોમર્શિયલ પ્લોટમાંથી ₹239 કરોડની આવક</title>
-      <link>https://www.gujaratsamachar.com/news/ahmedabad/amc-tp-scheme-plot-auction-3-commercial-plots-sold-rs-239-crore-6-plots-unsold-96249959600</link>
-      <guid isPermaLink="false">9d83d7aeccd220222eb0f562de1d58a3fc7dbd43</guid>
-      <category>ahmedabad</category>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>‘બાંગ્લાદેશ આઝાદ ન થયું હોત તો પાકિસ્તાની સેનાની ઠોકરો ખાવી પડત’: શેખ હસીનાના વર્તમાન સરકાર પર આકરા પ્રહાર</title>
-      <link>https://www.gujaratsamachar.com/news/national/if-bangladesh-had-not-become-independent-the-pakistani-army-would-have-had-to-face-defeat-sheikh-hasinas-strong-attack-on-the-current-government-82436279946</link>
-      <guid isPermaLink="false">c315b193530f186323025eec2dd571b9724dcfd5</guid>
-      <category>national</category>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>શું આગામી 6 મહિનામાં સોનું 1 લાખ રૂપિયાથી નીચે આવી શકે? નિષ્ણાતોએ કારણો સાથે આપ્યો અંદાજ</title>
-      <link>https://www.gujaratsamachar.com/news/business/gold-price-prediction-next-6-months-will-gold-fall-below-1-lakh-52270443867</link>
-      <guid isPermaLink="false">8f9b1cb5092c40b115ef805c62bc856ffb0df5b8</guid>
-      <category>business</category>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>સીમાંકન બિલ પર ઘમાસાણની તૈયારી: સંસદ સત્ર માટે સત્તા પક્ષ અને વિપક્ષે સાંસદોને જારી કર્યું વ્હિપ</title>
-      <link>https://www.gujaratsamachar.com/news/national/preparations-for-a-clash-over-the-delimitation-bill-the-ruling-party-and-the-opposition-issued-whips-to-mps-for-the-parliament-session-12200502321</link>
-      <guid isPermaLink="false">7ec1b0664dec8a7239e511fcd71bf284cd749127</guid>
-      <category>national</category>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>અમદાવાદ: પટવા શેરીના ડ્રગ સપ્લાયરનો પોલીસ પર હુમલો, સ્વબચાવમાં PIએ ફિરોઝને પગમાં ગોળી મારી</title>
-      <link>https://www.gujaratsamachar.com/news/ahmedabad/ahmedabad-patwa-street-accused-attacks-policemen-pi-shoots-feroz-in-the-leg-in-self-defense-90268923614</link>
-      <guid isPermaLink="false">af85c524e1c17963d20c2e5be1e7213d46fe6c5e</guid>
-      <category>ahmedabad</category>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>સાપ્તાહિક રાશિફળ: 30 નવેમ્બરથી 06 ડિસેમ્બર 2026, જાણો આ સપ્તાહનું તમારું રાશિ ભવિષ્ય</title>
-      <link>https://www.gujaratsamachar.com/news/astro/weekly-horoscope-november-30-to-december-06-2026-know-your-horoscope-for-this-week-34051319883</link>
-      <guid isPermaLink="false">6935ca27c154a352dcad6ed2cfaf82451441d81c</guid>
-      <category>astro</category>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>ગ્લોબલ વોર્મિંગથી નદીઓનું વહેણ 2,040 ક્યૂબિક કિ.મી ઘટયું</title>
-      <link>https://www.gujaratsamachar.com/news/news-focus/global-warming-has-reduced-river-flow-by-2040-cubic-km-53264195035</link>
-      <guid isPermaLink="false">3f2ef37300ee54df5182f7c0b30ac7c59f7de3ac</guid>
-      <category>news-focus</category>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Mon, 30 Nov 2026 03:30:04 +0000</lastBuildDate>
     <item>
       <title>એન્ટાર્કટિકાના ગગનમાં ઓઝોનની ચાદરમાં 2.5 કરોડ ચો.કિ.મી.નું ગાબડું, 48 વર્ષની સૌથી મોટી ઘટના</title>
       <link>https://www.gujaratsamachar.com/news/international/25-million-sq-km-hole-in-the-ozone-layer-over-antarctica-the-biggest-event-in-48-years-40585476642</link>
       <guid isPermaLink="false">486068969c813a33f94b0c379d12ddea90783fdf</guid>
       <category>international</category>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ભારતે નવેમ્બરમાં રશિયા પાસેથી ક્રૂડની ખરીદીમાં મોટો ઘટાડો કર્યો</title>
+      <link>https://www.gujaratsamachar.com/news/international/india-made-a-big-cut-in-crude-purchases-from-russia-in-november-35632789294</link>
+      <guid isPermaLink="false">3082ce5a252dc890c4c9121cada6193c6c733816</guid>
+      <category>international</category>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>રાજકોટ : ગોંડલમાં વેપારીની હત્યા-લૂંટ કેસમાં પોલીસનું હાફ એન્કાઉન્ટર, જાપ્તામાંથી ભાગવાના પ્રયાસમાં આરોપીને પગમાં ગોળી વાગી</title>
+      <link>https://www.gujaratsamachar.com/news/rajkot/rajkot-police-encounter-in-gondal-businessmans-robbery-case-accused-shot-in-leg-while-trying-to-escape-from-custody-98982729805</link>
+      <guid isPermaLink="false">6acb6bbdf6fd80ea0c284cb8e76cfc6724d6cab8</guid>
+      <category>rajkot</category>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>દારૂની માફક જ હવે ડ્રગ્સનો નશો કરનારાઓને ઓન ધ સ્પૉટ પકડી પાડવા ખાસ વાન તૈયાર</title>
+      <link>https://www.gujaratsamachar.com/news/ahmedabad/just-like-with-alcohol-now-a-special-van-is-ready-to-catch-drug-addicts-on-the-spot-47302625069</link>
+      <guid isPermaLink="false">e694d6d576ab03b294bcac025a28b966e1964c6c</guid>
+      <category>ahmedabad</category>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>સત્તામાં રહેવા નેતન્યાહુના મરણિયા પ્રયાસ છતાં આઈઝનકોટ ન માન્યા, રોટેશન PMની ઓફર પણ ઓફર ફગાવતા પેંચ ફસાયો</title>
+      <link>https://www.gujaratsamachar.com/news/international/despite-netanyahus-desperate-efforts-to-stay-in-power-eisenkot-refused-even-rejecting-the-offer-of-rotation-pm-got-caught-in-a-bind-70781511683</link>
+      <guid isPermaLink="false">7ffc81403fc0e6129b5dfb6a396b6daff6ab9e0b</guid>
+      <category>international</category>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>આજનું ભવિષ્ય: મિથુન અને ધન રાશિને નોકરી-ધંધામાં મોટો ફાયદો, જાણો કેવો રહેશે તમારો આજનો દિવસ</title>
+      <link>https://www.gujaratsamachar.com/news/astro/todays-future-gemini-and-sagittarius-will-have-big-gains-in-job-and-business-know-how-your-day-will-be-today-48914170969</link>
+      <guid isPermaLink="false">e1dbc4e2755c600646e445b1003a092d4da0e25c</guid>
+      <category>astro</category>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>સરકારી GMERS મેડિકલ કોલેજોમાં રેગિંગનું વધતું જતું દૂષણ, 2 વર્ષમાં 8 ઘટનાથી વિદ્યાર્થીઓ ભયભીત</title>
+      <link>https://www.gujaratsamachar.com/news/gandhinagar/raging-increasing-in-government-gmers-medical-colleges-students-scared-after-8-incidents-in-2-years-44257234319</link>
+      <guid isPermaLink="false">b251907eb50bbeb16cb0d4f5f430d9baecf58315</guid>
+      <category>gandhinagar</category>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -73,25 +66,32 @@
       <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Delimitation Bill 2026: સીમાંકન બિલ પર INDIA બ્લોકમાં તિરાડ: 30 નવેમ્બરે સંસદમાં બિલ રજૂ થશે; સ્ટાલિનનું સમર્થન, પવારના વલણ પર સસ્પેન્સ</title>
-      <link>https://www.gujaratsamachar.com/news/national/delimitation-bill-live-sonia-rahul-along-with-other-dignitaries-reached-chennai-to-convince-stalin-go-back-congress-posters-were-put-up-outside-his-house-53099357280</link>
-      <guid isPermaLink="false">2b920ef0a94c84fa796400d2167339feb527f41b</guid>
-      <category>national</category>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>ભારતે નવેમ્બરમાં રશિયા પાસેથી ક્રૂડની ખરીદીમાં મોટો ઘટાડો કર્યો</title>
-      <link>https://www.gujaratsamachar.com/news/international/india-made-a-big-cut-in-crude-purchases-from-russia-in-november-35632789294</link>
-      <guid isPermaLink="false">3082ce5a252dc890c4c9121cada6193c6c733816</guid>
-      <category>international</category>
+      <title>ગુજરાતના 9 જિલ્લામાં 72 ATMને તાળા, બેંકોને જંગી ખર્ચ નથી પોષાતો, ગ્રાહકો સામે મોટી મુસીબત</title>
+      <link>https://www.gujaratsamachar.com/news/ahmedabad/Gujarat-ATM-Network-Shrinks-in-9-Districts-Despite-Overall-Rise-Monthly-Maintenance-Cost-Tops-Rs-120-Lakh-59870929402</link>
+      <guid isPermaLink="false">da3e5990c2b682078e100b0ffffc3578f6a1e75c</guid>
+      <category>ahmedabad</category>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>સીમાંકન અને મહિલા અનામતના અમલ માટે બંધારણીય સુધારો જરૂરી, સરકારનો 371 સાંસદોના સમર્થનનો દાવો</title>
-      <link>https://www.gujaratsamachar.com/news/national/constitutional-amendment-required-for-implementation-of-delimitation-and-womens-reservation-government-claims-support-of-371-mps-88578635577</link>
-      <guid isPermaLink="false">f2861d3085bd053b2541aef786207b73eaf1436c</guid>
+      <title>11 ડેમોમાં મર્યાદિત જળસંગ્રહ, ખેડૂતોને સિંચાઈનું પાણી આપવું કે ઉનાળા માટે બચાવવું ? તંત્ર સામે પડકાર!</title>
+      <link>https://www.gujaratsamachar.com/news/sabarkantha/limited-water-storage-in-11-dams-should-we-provide-irrigation-water-to-farmers-or-save-it-for-summer-a-challenge-to-the-system-88814984878</link>
+      <guid isPermaLink="false">944ca2d09cb942cdf38e719775092352c950fa79</guid>
+      <category>sabarkantha</category>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ગુજરાતમાં નદીઓનું અસ્તિત્વ જોખમમાં, સાબરમતી વેન્ટિલેટર પર, નર્મદા-મહી જેવી નદીઓના પ્રવાહમાં 30% નો ઘટાડો</title>
+      <link>https://www.gujaratsamachar.com/news/ahmedabad/gujarat-rivers-crisis-sabarmati-narmada-mahi-natural-baseflow-drops-87065936560</link>
+      <guid isPermaLink="false">8f569d2e5b47ff270402aec568e03a53053e5a3f</guid>
+      <category>ahmedabad</category>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>LIVE: આજે લોકસભામાં સીમાંકન બિલ મુદ્દે ઘમસાણ, DMKનું સમર્થન અને પવારના મૌનથી સસ્પેન્સ વધ્યું, વિપક્ષે કમર કસી, PM મોદીએ આપ્યું મોટું નિવેદન</title>
+      <link>https://www.gujaratsamachar.com/news/national/live-delimitation-bill-to-be-introduced-in-lok-sabha-today-dmks-support-amid-pawars-silence-nda-claims-support-of-371-mps-all-eyes-on-india-alliance-52879134864</link>
+      <guid isPermaLink="false">e433016bd1d4eb380e4ed376df666643ee52bb51</guid>
       <category>national</category>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
