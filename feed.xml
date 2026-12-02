@@ -8,75 +8,40 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>gu</language>
-    <lastBuildDate>Wed, 02 Dec 2026 05:55:36 +0000</lastBuildDate>
-    <item>
-      <title>હોલિવૂડને મોટો આઘાત, 'બેટમેન'ના આલ્ફ્રેડ અને બે વખતના ઓસ્કાર વિજેતા અભિનેતા માઈકલ કેનનું 93 વર્ષની વયે નિધન</title>
-      <link>https://www.gujaratsamachar.com/news/entertainment/big-shock-to-hollywood-batmans-alfred-and-two-time-oscar-winning-actor-michael-caine-passes-away-at-the-age-of-93-68975194552</link>
-      <guid isPermaLink="false">fcdfec838bdba272e877387a8bc8d3225ec690bf</guid>
-      <category>entertainment</category>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>લોકસભામાં સીમાંકન બિલ પાસ થયા બાદ હવે સમજો રાજ્યસભાની નંબર ગેમ અને આગળ શું થશે?</title>
-      <link>https://www.gujaratsamachar.com/news/national/after-the-passage-of-the-delimitation-bill-in-the-lok-sabha-now-understand-the-numbers-game-of-the-rajya-sabha-and-what-will-happen-next-85701367264</link>
-      <guid isPermaLink="false">a5fea2cdd0997924d63c59223e09d89173dd637d</guid>
-      <category>national</category>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>'દેશ સાથે ગદ્દારી મુબારક...' સુપ્રિયા સુલેનો ફોટો શેર કરી કોંગ્રેસનો પ્રહાર, સીમાંકન બિલ મુદ્દે NDAને કર્યું હતું સમર્થન</title>
-      <link>https://www.gujaratsamachar.com/news/national/Delimitation-Bill-Row-Congress-Slams-Supriya-Sule-AAP-Leaders-as-Opposition-Rift-Widens-77631938069</link>
-      <guid isPermaLink="false">a1498f1bad9c2cb8ef7306d9916e37fae6d4c346</guid>
-      <category>national</category>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>અમદાવાદના ઓઢવમાં ટ્રક ફરી વળતા 59 વર્ષીય સાયકલ સવારનું કરુણ મોત, નોકરી પૂરી કરી ઘરે પરત ફરતા અકસ્માત</title>
-      <link>https://www.gujaratsamachar.com/news/ahmedabad/a-59-year-old-cyclist-tragically-died-after-being-hit-by-a-truck-at-full-speed-in-odhav-ahmedabad-the-occurred-while-he-was-returning-home-after-completing-his-job-from-kathwada-gidc-74662432834</link>
-      <guid isPermaLink="false">7c0f6de51896e6ab4bb6800e13fa948895f034d5</guid>
-      <category>ahmedabad</category>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>અમદાવાદ એરપોર્ટ પર એક જ દિવસમાં 5 ફ્લાઈટ્સ કેન્સલ થતા ભારે હોબાળો, મુસાફરોને હાલાકી</title>
-      <link>https://www.gujaratsamachar.com/news/ahmedabad/huge-uproar-at-ahmedabad-airport-as-5-flights-cancelled-in-a-single-day-passengers-in-distress-61681945451</link>
-      <guid isPermaLink="false">6f8250581e21d0ca785eb46a4625b42509d94c65</guid>
-      <category>ahmedabad</category>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>બુધની વૃશ્ચિકમાં એન્ટ્રીથી 4 રાશિઓના કપરા દિવસો શરૂ, વિચાર્યા વગર નિર્ણય લીધા તો થશે મોટું નુકસાન</title>
-      <link>https://www.gujaratsamachar.com/news/astro/Mercury-Transit-in-Scorpio-Dec-2-2026-Key-Cautions-for-Aries-Leo-Libra-Sagittarius-Pisces-64472973847</link>
-      <guid isPermaLink="false">d7132dcf442742c6161f9af266159dc89a466e1b</guid>
-      <category>astro</category>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>રોકાણ જગતનો સિતારો આથમ્યો, 96 વર્ષની વયે વોરેન બફેટનું નિધન, 9 મહિના પહેલાં છોડ્યું હતું CEO પદ</title>
-      <link>https://www.gujaratsamachar.com/news/business/the-star-of-the-investment-world-has-set-warren-buffett-passes-away-at-the-age-of-96-had-left-the-ceo-position-9-months-ago-62464742098</link>
-      <guid isPermaLink="false">255ba988e1e3bfa8a9d4afb04355b83d2cc5985f</guid>
-      <category>business</category>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>‘એપસ્ટિન ફાઇલ્સ’ મામલે ટ્રમ્પની મુશ્કેલીઓ વધશે? US સંસદમાં ભારે બહુમતી સાથે મહત્ત્વનું બિલ પસાર</title>
-      <link>https://www.gujaratsamachar.com/news/international/will-trumps-troubles-increase-in-the-epistol-files-case-important-bill-passed-with-a-huge-majority-in-the-us-parliament-83105317856</link>
-      <guid isPermaLink="false">723928c4ca40f10d67e0dfc24fbaf022f43ecad8</guid>
-      <category>international</category>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>શેરબજારમાં ભારે કડાકો: સેન્સેક્સમાં 946 અને નિફ્ટીમાં 193 પોઈન્ટનું ગાબડું, એશિયન બજારોમાં મિશ્ર વલણ</title>
-      <link>https://www.gujaratsamachar.com/news/business/huge-crash-in-the-stock-market-sensex-falls-946-points-and-nifty-falls-193-points-mixed-trend-in-asian-markets-24091011408</link>
-      <guid isPermaLink="false">f27008e73b163b3b167786493d1045b2409f5fb2</guid>
-      <category>business</category>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Wed, 02 Dec 2026 08:00:28 +0000</lastBuildDate>
     <item>
       <title>દ્વારકા પાસે આવેલા બ્લૂ ફ્લેગ બીચ શિવરાજપુરની કાયાપલટ થશે, જાણો કઈ કઈ નવી સુવિધાઓ મળશે</title>
       <link>https://www.gujaratsamachar.com/news/devbhumi-dwarka/blue-flag-beach-shivrajpur-near-dwarka-will-be-transformed-know-what-new-facilities-will-be-available-39482416845</link>
       <guid isPermaLink="false">b8dd699be4f629a5855f71410b8df291b58baaa4</guid>
       <category>devbhumi-dwarka</category>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>પૈસા, રોકાણ, સફળતા અને જીવન... દિલને સ્પર્શી જાય તેવા વોરેન બફેટના આ 20 અનમોલ વિચારો</title>
+      <link>https://www.gujaratsamachar.com/news/international/money-investment-success-and-life-these-20-priceless-thoughts-of-warren-buffett-that-will-touch-your-heart-40872008694</link>
+      <guid isPermaLink="false">dc414deac304f6d5d9ccf2fed8a24da3b850b7e3</guid>
+      <category>international</category>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ઘર બેઠાં કમાણીના ચક્કરમાં કાર રેન્ટ પર આપનારા સાવધાન, અમદાવાદનો આંખ ઉઘાડતો કિસ્સો</title>
+      <link>https://www.gujaratsamachar.com/news/ahmedabad/beware-of-those-who-rent-cars-in-the-pursuit-of-earning-money-from-home-an-eye-opening-story-from-ahmedabad-70824885274</link>
+      <guid isPermaLink="false">d839164cdf0bc8d1db94a4bb75a4a649d7e08597</guid>
+      <category>ahmedabad</category>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>વાયદા બજારમાં ભારે ઉથલપાથલ: ઘટાડા સાથે ખુલ્યા બાદ જોરદાર રિકવરી, સોનું 1547 અને ચાંદી 3058 રૂપિયા ઉછળી</title>
+      <link>https://www.gujaratsamachar.com/news/business/huge-upheaval-in-the-futures-market-strong-recovery-after-opening-with-a-decline-gold-rose-by-rs-1547-and-silver-by-rs-3058-32466135493</link>
+      <guid isPermaLink="false">8a6fcceede046b7143d3a16f6c16f493a4c1e659</guid>
+      <category>business</category>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>વૉરન બફેટેના 4 મંત્રો જે તમને શેરબજારમાં કમાણી કરતા શીખવાડી શકે</title>
+      <link>https://www.gujaratsamachar.com/news/business/4-mantras-from-warren-buffett-that-can-teach-you-how-to-make-money-in-the-stock-market-75483274624</link>
+      <guid isPermaLink="false">92d6744d6aea865a4670398b8b42a62fd4362f5e</guid>
+      <category>business</category>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -87,10 +52,45 @@
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>વાયદા બજારમાં ભારે ઉથલપાથલ: ઘટાડા સાથે ખુલ્યા બાદ જોરદાર રિકવરી, સોનું 1547 અને ચાંદી 3058 રૂપિયા ઉછળી</title>
-      <link>https://www.gujaratsamachar.com/news/business/huge-upheaval-in-the-futures-market-strong-recovery-after-opening-with-a-decline-gold-rose-by-rs-1547-and-silver-by-rs-3058-32466135493</link>
-      <guid isPermaLink="false">8a6fcceede046b7143d3a16f6c16f493a4c1e659</guid>
+      <title>વડોદરાના વાહનચાલકોને ઝટકો, CNG પ્રતિ કિલોએ ₹2.00 મોંઘુ થતાં નવો ભાવ ₹92.50</title>
+      <link>https://www.gujaratsamachar.com/news/baroda/vadodara-motorists-suffer-setback-cng-becomes-costlier-by-indian-rupee200-per-kg-new-price-indian-rupee9250-41690692755</link>
+      <guid isPermaLink="false">2c9b7e65732b46cba41f9914f36a8b6c78bcb58c</guid>
+      <category>baroda</category>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>બ્રિટનમાં ભારતીય મૂળના ડૉક્ટરે પત્નીની હત્યા કરી, જિયુ-જિત્સુ ઈન્સ્ટ્રક્ટર સાથે અફેર પકડાતા રોષે ભરાયો હતો</title>
+      <link>https://www.gujaratsamachar.com/news/international/UK-Indian-Origin-Dentist-Accused-of-Murdering-Wife-Over-Affair-with-Jiu-Jitsu-Instructor-42258765029</link>
+      <guid isPermaLink="false">61e37bc8a3ea2dc6d741dce9a08470399874ab92</guid>
+      <category>international</category>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>અમદાવાદમાં ડ્રગ્સ માફિયાઓ સામે બુલડોઝર એક્શન: 35 ગુનામાં આરોપી જાવેદ પઠાણનું ફતેવાડીમાં ગેરકાયદે બાંધકામ તોડાયું</title>
+      <link>https://www.gujaratsamachar.com/news/ahmedabad/bulldozer-action-against-drug-mafia-in-ahmedabad-illegal-construction-of-javed-thackeray-accused-of-35-crimes-demolished-in-fatehwadi-62956764962</link>
+      <guid isPermaLink="false">ec00448e80d5befa98254e4c8c6ecdd86a578500</guid>
+      <category>ahmedabad</category>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>સેન્સેક્સ 1,200 પોઈન્ટથી વધુ તૂટ્યો, રોકાણકારોના ₹5 લાખ કરોડ સ્વાહા; કડાકાના 5 મહત્ત્વના કારણો</title>
+      <link>https://www.gujaratsamachar.com/news/business/sensex-falls-by-more-than-1200-points-investors-lose-indian-rupee5-lakh-crore-5-major-reasons-for-the-crash-20957353811</link>
+      <guid isPermaLink="false">b500c4f43c4aefaafc46b6834e6f1fcab356fd0c</guid>
       <category>business</category>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>મહારાષ્ટ્રના રાજકારણમાં ભૂકંપના એંધાણ, શરદ પવારની NCP સાથે કોંગ્રેસ છેડો ફાડવાની તૈયારીમાં, દિલ્હીમાં નેતાઓના ધામા</title>
+      <link>https://www.gujaratsamachar.com/news/national/earthquake-in-maharashtra-politics-congress-preparing-to-break-with-sharad-pawars-ncp-leaders-residences-in-delhi-41521414029</link>
+      <guid isPermaLink="false">ec81b7ad2b1dbfe390d2c80338ce52155608ef9c</guid>
+      <category>national</category>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>દુષ્કાળગ્રસ્ત દેવભૂમિ દ્વારકા, પોરબંદર, કચ્છ અને જામનગરના ખેડૂતોને હેક્ટર દીઠ ₹8500 નહીં ₹11000 સહાય ચૂકવાશે, કેન્દ્ર સરકાર ચૂકવશે વધારાના ₹2500</title>
+      <link>https://www.gujaratsamachar.com/news/gandhinagar/farmers-of-drought-hit-devbhoomi-dwarka-porbandar-kutch-and-jamnagar-will-be-paid-indian-rupee11000-assistance-per-hectare-instead-of-indian-rupee8500-the-central-government-will-pay-an-additional-indian-rupee2500-92604087360</link>
+      <guid isPermaLink="false">3200b135e14843fbdfd13f747907e933044057c1</guid>
+      <category>gandhinagar</category>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
