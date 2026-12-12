@@ -8,21 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>gu</language>
-    <lastBuildDate>Sat, 12 Dec 2026 17:52:38 +0000</lastBuildDate>
-    <item>
-      <title>ખેડૂતો માટે 'ઠંડી' આગાહી, આગામી દિવસોમાં માત્ર 2-3 ડિગ્રી તાપમાન ઘટશે, ચમકારા માટે હજુ જોવી પડશે રાહ</title>
-      <link>https://www.gujaratsamachar.com/news/ahmedabad/gujarat-weather-forecast-minimum-temperature-drop-dry-weather-western-disturbance-20601134868</link>
-      <guid isPermaLink="false">77b661e75c2e19dc8be240330369ed59754110dd</guid>
-      <category>ahmedabad</category>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>ફેક્ટ ચેક: ગ્રામ પંચાયત ચૂંટણી-2027નો કાર્યક્રમ જાહેર થયાનો પત્ર વાયરલ, જાણો શું છે હકીકત</title>
-      <link>https://www.gujaratsamachar.com/news/gandhinagar/gujarat-gram-panchayat-election-2027-schedule-viral-letter-fake-fact-check-78302367057</link>
-      <guid isPermaLink="false">402acdbbaa5fc470b920b24b403b6b4e387f9470</guid>
-      <category>gandhinagar</category>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sat, 12 Dec 2026 18:51:35 +0000</lastBuildDate>
     <item>
       <title>Explainer : સીમાંકન અને મહિલા અનામત બિલને રાષ્ટ્રપતિની મહોર, કાયદો બનતા 2029ની ચૂંટણીનો માર્ગ મોકળો; ગુજરાતના ઉદાહરણથી સમજો આગળની સંપૂર્ણ પ્રક્રિયા</title>
       <link>https://www.gujaratsamachar.com/news/national/explainer-delimitation-and-womens-reservation-bill-gets-presidents-assent-paving-the-way-for-2029-elections-by-becoming-law-understand-the-entire-process-ahead-from-the-example-of-gujarat-50962384001</link>
@@ -66,13 +52,6 @@
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>વિસનગર ગુરૂદ્વારા વિવાદ: 'નવી જગ્યા આપી ત્યાં ગટર છે, ગુરૂ સાહેબ સુશોભિત ન થઈ શકે', હરિયાણા શીખ સમુદાયનો આરોપ</title>
-      <link>https://www.gujaratsamachar.com/news/mehsana/mehsana-visnagar-gurudwara-demolition-row-gujarat-govt-allots-land-new-gurudwara-73489822996</link>
-      <guid isPermaLink="false">6c05d672787adb48e8d34e45c50286acb89b52a7</guid>
-      <category>mehsana</category>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>ઈઝરાયલ બાદ બેલ્જિયમમાં રાજકીય ઉથલ-પાથલ, બજેટ વિવાદમાં વડાપ્રધાને આપ્યું રાજીનામું</title>
       <link>https://www.gujaratsamachar.com/news/international/after-israel-political-turmoil-in-belgium-prime-minister-resigns-over-budget-dispute-22664877803</link>
       <guid isPermaLink="false">32990a7f343f51558c6d73b346e65efc713c09bf</guid>
@@ -87,9 +66,30 @@
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>JK: સાંબામાં ભારત-પાકિસ્તાન સીમા પર ભારે ગોળીબાર, BSF જવાનોએ ઘૂસણખોરીનો પ્રયાસ કર્યો નિષ્ફળ, હાઈએલર્ટ જાહેર</title>
+      <title>વિસનગર ગુરૂદ્વારા વિવાદ: 'નવી જગ્યા આપી ત્યાં ગટર છે, ગુરૂ સાહેબ સુશોભિત ન થઈ શકે', હરિયાણા શીખ સમુદાયનો આરોપ</title>
+      <link>https://www.gujaratsamachar.com/news/mehsana/mehsana-visnagar-gurudwara-demolition-row-gujarat-govt-allots-land-new-gurudwara-73489822996</link>
+      <guid isPermaLink="false">6c05d672787adb48e8d34e45c50286acb89b52a7</guid>
+      <category>mehsana</category>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>JK: સાંબામાં ભારત-પાકિસ્તાન સીમા પર ભારે ગોળીબાર, BSF જવાનોએ ઘૂસણખોરીનો પ્રયાસ કર્યો નિષ્ફળ, હાઇઍલર્ટ જાહેર</title>
       <link>https://www.gujaratsamachar.com/news/national/jk-heavy-firing-on-india-pakistan-border-in-samba-bsf-jawans-failed-infiltration-attempt-high-alert-declared-66718792273</link>
       <guid isPermaLink="false">f9874592300bd0e2598b8a82793fa52060e945aa</guid>
+      <category>national</category>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>RBIની મોટી કાર્યવાહી! બૅંકો જેવું કામ કરતી 36 કંપનીઓનું રજિસ્ટ્રેશન કેન્સલ, 27એ સરેન્ડર કર્યું લાયસન્સ</title>
+      <link>https://www.gujaratsamachar.com/news/business/rbis-big-action-registration-of-36-companies-acting-like-banks-cancelled-27-surrendered-their-licenses-23276617212</link>
+      <guid isPermaLink="false">da47ac2c58d3f546ad99a085cc53ca596e10944a</guid>
+      <category>business</category>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>G20 સમિટ વખતે PM મોદીની હાજરીમાં ભારત-US વચ્ચે ટ્રેડ ડીલનું એલાન સંભવ, રિપોર્ટમાં દાવો</title>
+      <link>https://www.gujaratsamachar.com/news/national/india-us-trade-deal-likely-to-be-announced-in-presence-of-pm-modi-at-g20-summit-report-claims-44345352799</link>
+      <guid isPermaLink="false">848ff86fbfa3003e76183aaeee7a0c623165545b</guid>
       <category>national</category>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
     </item>
