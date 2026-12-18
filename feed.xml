@@ -8,35 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>gu</language>
-    <lastBuildDate>Fri, 18 Dec 2026 15:05:17 +0000</lastBuildDate>
-    <item>
-      <title>નવા વર્ષે મુસાફરોને ઝટકો: ઇન્ટરનેશનલ ફ્લાઇટના ભાડામાં વધારાની જાહેરાત, જાન્યુઆરીથી નવો નિયમ લાગુ</title>
-      <link>https://www.gujaratsamachar.com/news/national/new-years-shock-to-passengers-increase-in-international-flight-fares-announced-new-rules-also-announced-13001128921</link>
-      <guid isPermaLink="false">9da3b07f5820c0522fbefdff087d70646b73c190</guid>
-      <category>national</category>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>PSL ટીમની શરમજનક હરકત! મિચેલ માર્શના વીડિયોમાં ભારતનું અપમાન થતા ફેન્સ ભડક્યા</title>
-      <link>https://www.gujaratsamachar.com/news/national/shameful-act-by-psl-team-fans-outraged-after-mitchell-marsh-insults-india-in-video-26383264071</link>
-      <guid isPermaLink="false">2193bf909ab1ac3f4de857f889b021d01ef6d0b3</guid>
-      <category>national</category>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>ધરખમ ઘટાડો! સોનું રૂ.1,800 તો ચાંદી રૂ.3,000 સસ્તી; 2027 સુધીમાં ક્યાં પહોંચશે ભાવ?</title>
-      <link>https://www.gujaratsamachar.com/news/business/drastic-decline-gold-is-rs-1800-cheaper-silver-rs-3000-cheaper-where-will-the-price-reach-by-2027-85241962693</link>
-      <guid isPermaLink="false">d92a6f623bdbacd0749d45a9f2c1e1e364b4122e</guid>
-      <category>business</category>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>U19 એશિયા કપમાં ભારતનો દબદબો! બાંગ્લાદેશને 55 રને હરાવી ફાઈનલમાં એન્ટ્રી, હવે શ્રીલંકા સામે મહામુકાબલો</title>
-      <link>https://www.gujaratsamachar.com/news/sports/india-dominates-u19-asia-cup-enters-final-by-defeating-bangladesh-by-55-runs-now-face-sri-lanka-in-epic-clash-46752780781</link>
-      <guid isPermaLink="false">f609b3b25ed8673c9126c40af267869307e58407</guid>
-      <category>sports</category>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Fri, 18 Dec 2026 15:58:57 +0000</lastBuildDate>
     <item>
       <title>PM મોદીને ઈઝરાયલના નવા વડાપ્રધાન આઈઝેનકોટનો ફોન: સહયોગ સહિત અનેક મુદ્દે કરી મહત્વની ચર્ચા</title>
       <link>https://www.gujaratsamachar.com/news/national/pm-modi-receives-call-from-new-israeli-prime-minister-eisenkot-important-discussions-on-many-issues-including-cooperation-87162501308</link>
@@ -66,6 +38,13 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>રાજકોટ: વડાળાની સીમમાં 17 ઘેટાં-બકરાના શંકાસ્પદ મોત, ખાબોચિયામાંથી પાણી પીધા બાદ તબિયત લથડી હોવાની પશુમાલિકની આશંકા</title>
+      <link>https://www.gujaratsamachar.com/news/rajkot/rajkot-17-sheep-and-goats-die-mysteriously-in-vadala-outskirts-contaminated-puddle-water-suspected-74494946514</link>
+      <guid isPermaLink="false">9bb6aac803b9e939553ad12113afea92722b62d4</guid>
+      <category>rajkot</category>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>વર્લ્ડકપ પ્લાનમાં આ બંને ખેલાડીનું સ્થાન પાક્કું! અમદાવાદમાં કોચનું મોટું નિવેદન</title>
       <link>https://www.gujaratsamachar.com/news/sports/the-place-of-these-two-players-in-the-world-cup-plan-is-certain-the-coachs-big-statement-in-ahmedabad-41660632897</link>
       <guid isPermaLink="false">4843c2bce2bc8acc2f47be8dc6447021631fab0d</guid>
@@ -80,10 +59,31 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>‘રસ્તા જ સારા ના હોય તો પૂરેપૂરો ટોલ ટેક્સ કેમ વસૂલવાનો?’, સુપ્રીમ કોર્ટનો ઐતિહાસિક ચુકાદો</title>
+      <title>‘રસ્તા જ સારા ના હોય તો પૂરેપૂરો ટોલ ટેક્સ ના વસૂલી શકાય’, સુપ્રીમ કોર્ટનો ઐતિહાસિક ચુકાદો</title>
       <link>https://www.gujaratsamachar.com/news/national/if-the-roads-are-not-good-why-collect-full-toll-tax-supreme-courts-historic-verdict-44785172243</link>
       <guid isPermaLink="false">1de7bc404ae09861981d903382d234ddf4e14aaf</guid>
       <category>national</category>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>VIDEO: શેખ હસીનાના હેલિકોપ્ટરને રોકવા બાંગ્લાદેશની વિચિત્ર તૈયારી: બોર્ડર પર વાંસ લગાવ્યા, હેલીપેડ બન્યા બંકર</title>
+      <link>https://www.gujaratsamachar.com/news/national/video-bangladeshs-strange-preparation-to-stop-sheikh-hasinas-helicopter-bamboo-planted-on-the-border-helipad-turned-into-bunker-51740433208</link>
+      <guid isPermaLink="false">4218dc82d337e6b76c3b3608718e2aa5ab007a6e</guid>
+      <category>national</category>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>VIDEO | ઉત્તરાયણ પહેલાં બજારમાં ‘બર્ડ કાઈટ’નો ક્રેઝ: 50 મીટર ઊંચે ઊડતા પતંગનો ₹150માં સેટ, સ્વદેશીના દાવા પર સવાલ</title>
+      <link>https://www.gujaratsamachar.com/news/ahmedabad/bird-kite-craze-in-the-market-before-uttarayan-kite-set-flying-50-meters-high-for-indian-rupee150-question-on-swadeshis-claim-84002124152</link>
+      <guid isPermaLink="false">7b3c93cdf61719a49e12586d687a69b15822fa00</guid>
+      <category>ahmedabad</category>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>અમદાવાદમાં ભારત-શ્રીલંકા વન-ડે મેચ: 85 હજારથી વધુ દર્શકોની સુરક્ષા માટે 2,000થી વધુ પોલીસ તૈનાત</title>
+      <link>https://www.gujaratsamachar.com/news/ahmedabad/ahmedabad-india-vs-sri-lanka-odi-match-over-2000-police-deployed-at-narendra-modi-stadium-traffic-advisory-32003709669</link>
+      <guid isPermaLink="false">e110867a876ced93dfe4d0394068a1ce324e0de6</guid>
+      <category>ahmedabad</category>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
