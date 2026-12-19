@@ -8,61 +8,33 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>gu</language>
-    <lastBuildDate>Sat, 19 Dec 2026 03:04:37 +0000</lastBuildDate>
-    <item>
-      <title>મોરેશિયસમાં ભારતીય નેવીનું મધદરિયે મોટું ઓપરેશન, ₹540 કરોડના ડ્રગ્સ સાથે પાકિસ્તાન-ઇરાનના નાગરિકોનું જહાજ પકડ્યું</title>
-      <link>https://www.gujaratsamachar.com/news/international/major-operation-in-mauritius-sea-with-the-help-of-indian-navy-drugs-worth-rs-540-crore-seized-44671461589</link>
-      <guid isPermaLink="false">a2420c1fb522259e9310cbd5ebc012f256e8db5e</guid>
-      <category>international</category>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>ભૂતાનમાં 4.5ની તીવ્રતાના ભૂકંપનો આંચકો, ભારતના જલપાઈગુડી-સિલિગુડી સહિતના વિસ્તારોમાં પણ ધરતી ધ્રૂજી</title>
-      <link>https://www.gujaratsamachar.com/news/national/earthquake-of-magnitude-45-jolts-bhutan-tremors-felt-in-areas-including-jalpaiguri-siliguri-in-india-72511201234</link>
-      <guid isPermaLink="false">27b8d3a83c4cef1849699c56bae3f71a50f0acbe</guid>
-      <category>national</category>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>બાળકોને સોશિયલ મીડિયાની લતથી બચાવવા મોટો પ્રસ્તાવ: ડૂમસ્ક્રોલિંગ, ઓટો-પ્લે, AI કમ્પેનિયન્સ પર પ્રતિબંધની ભલામણ</title>
-      <link>https://www.gujaratsamachar.com/news/national/big-proposal-to-protect-children-from-social-media-addiction-recommendation-to-ban-doomscrolling-auto-play-ai-companions-59602053852</link>
-      <guid isPermaLink="false">c4eb942abdfe84d99bc3271068d7deddaf630ea2</guid>
-      <category>national</category>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>ખાંડની બે થી ત્રણ મિલિયન ટન આયાત કરાશે, ભાવમાં ઘટાડો થશે</title>
-      <link>https://www.gujaratsamachar.com/news/business/two-to-three-million-tonnes-of-sugar-will-be-imported-prices-will-come-down-68946955248</link>
-      <guid isPermaLink="false">f7d9e53d451bd44b8dbbb43f2b48d242fb265f9e</guid>
-      <category>business</category>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>બ્રહ્માંડનું સૌથી શક્તિશાળી ગુરુત્વાકર્ષણનું મોજું પૃથ્વી સાથે ટકરાયું</title>
-      <link>https://www.gujaratsamachar.com/news/international/the-most-powerful-gravitational-wave-in-the-universe-collided-with-earth-20637508455</link>
-      <guid isPermaLink="false">f260d13a7403432a900864edbd2350b119054417</guid>
-      <category>international</category>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>ગુજરાતમાં ઠંડીના ચમકારામાં રાહતના સંકેત, ઉત્તર ભારતમાં બે પશ્ચિમી વિક્ષોભની અસરથી ઠંડી વધશે</title>
-      <link>https://www.gujaratsamachar.com/news/ahmedabad/there-will-be-some-relief-from-the-cold-snap-in-gujarat-impact-of-two-western-disturbances-in-north-india-minimum-temperature-in-gujarat-will-drop-to-19-then-increase-68339162082</link>
-      <guid isPermaLink="false">5f92f442e532cde32f84b78461c55e466035414f</guid>
-      <category>ahmedabad</category>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>'ન સેના બચી છે, ન પૈસા... બે અઠવાડિયામાં ઓઈલ પણ નહીં બચે': ઈરાનને બરબાદ કરવા ટ્રમ્પનો નવો દાવ</title>
-      <link>https://www.gujaratsamachar.com/news/international/no-army-left-no-money-iran-wont-even-have-oil-left-in-two-weeks-donald-trumps-big-claim-demands-defense-bill-to-complete-action-against-iran-18807005932</link>
-      <guid isPermaLink="false">e8ccec717af3dd41757d84e341f29367e00a538f</guid>
-      <category>international</category>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sat, 19 Dec 2026 04:04:36 +0000</lastBuildDate>
     <item>
       <title>400 છગ્ગા, સદીની હેટ્રિક... રોહિત શર્માના નિશાને 3 મહારેકોર્ડ, આજે શ્રીલંકા સામે ત્રીજી વન-ડે</title>
       <link>https://www.gujaratsamachar.com/news/sports/400-sixes-century-hat-trick-rohit-sharma-has-3-great-records-in-his-sights-third-odi-against-sri-lanka-today-37827703815</link>
       <guid isPermaLink="false">7a6c03539a691f6a5ad508ee1b76aeaaffd0f0ea</guid>
       <category>sports</category>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>9.5 ડિગ્રી સાથે નલિયા સૌથી ઠંડુગાર, અમદાવાદમાં સતત બીજા દિવસે 15 ડિગ્રીથી નીચું તાપમાન</title>
+      <link>https://www.gujaratsamachar.com/news/ahmedabad/naliya-is-the-coldest-at-95-degrees-ahmedabad-has-temperatures-below-15-degrees-for-the-second-consecutive-day-99707034612</link>
+      <guid isPermaLink="false">914ba9073e55e58c64718af1b58a1d3797e20261</guid>
+      <category>ahmedabad</category>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ગુજરાતના આગામી મુખ્ય સચિવ કોણ? એમ.કે.દાસને એક્સટેન્શન કે પછી જયંતિ રવિને મળશે તક</title>
+      <link>https://www.gujaratsamachar.com/news/gandhinagar/who-will-be-the-next-chief-secretary-of-gujarat-will-mk-das-get-an-extension-or-jayanti-ravi-get-a-chance-59032236148</link>
+      <guid isPermaLink="false">362c49034c606af28797cb44dad724cdd8421ca0</guid>
+      <category>gandhinagar</category>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ફ્લાવર શૉ એટલે ભ્રષ્ટાચારની દુકાન, બજાર ભાવ કરતાં બે ત્રણ ગણો ખર્ચો કરાયો, સ્કલ્પચર રૂપી આર્ટના નામે સામાન્ય ફ્રેમવર્ક તૈયાર કર્યા</title>
+      <link>https://www.gujaratsamachar.com/news/ahmedabad/flower-show-is-a-shop-of-corruption-spending-two-to-three-times-the-market-price-preparing-a-general-framework-in-the-name-of-sculpture-and-art-87430280058</link>
+      <guid isPermaLink="false">39d85feb4b42298b01badf51bc16739aac23b372</guid>
+      <category>ahmedabad</category>
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -73,6 +45,13 @@
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>દર 5 માંથી એક પુખ્ત ઓસ્ટિયોપોરોસિસનો શિકાર, હાડકાં મજબૂત રાખવા 5 બાબતો ખાસ ધ્યાનમાં રાખો</title>
+      <link>https://www.gujaratsamachar.com/news/health/one-in-every-5-adults-suffers-from-osteoporosis-keep-5-things-in-mind-to-keep-bones-strong-67738810879</link>
+      <guid isPermaLink="false">6b1983200a66ba4c436b9648bfe33c80cb98b54c</guid>
+      <category>health</category>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>દેશભરમાં 3 કરોડથી વધુ આધાર નંબર બંધ: ક્યાંક તમારું કે પરિવારનું આધાર તો નથી કપાયું ને? UIDAI નો મોટો ધડાકો</title>
       <link>https://www.gujaratsamachar.com/news/utility/more-than-3-crore-aadhaar-numbers-disconnected-across-the-country-87926472219</link>
       <guid isPermaLink="false">8861eeaeb41aa1668c9672fc114fda26b72709a8</guid>
@@ -80,14 +59,35 @@
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>કોમનવેલ્થ ગેમ્સ પહેલાં અમદાવાદમાં 10,000 મકાનોનું ડિમોલિશન થશે, ગરીબોના અરમાનોના કાટમાળ પર થશે વિકાસ</title>
+      <title>ગુજરાતમાં દુષ્કાળ જાહેર થયાને બે મહિના થયા પણ હજુ રાહતકાર્યો શરૂ ન થયા, સહાય કાગળ પર રહી!</title>
+      <link>https://www.gujaratsamachar.com/news/gandhinagar/it-has-been-two-months-since-drought-was-declared-in-gujarat-but-relief-work-has-not-yet-begun-aid-remains-on-paper-93361972552</link>
+      <guid isPermaLink="false">374ab775b90b86f076fae5f142b1e87a469d8fc2</guid>
+      <category>gandhinagar</category>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ઘઉં, ચણાં, ધાણાં સહિતના રવિપાક પર સંકટના વાદળ, વરસાદ બાદ હવે હવામાન વિલનની ભૂમિકામાં, ઉત્પાદનમાં ગાબડું પડવાની આશંકા</title>
+      <link>https://www.gujaratsamachar.com/news/ahmedabad/clouds-of-danger-loom-over-rabi-crops-including-wheat-gram-and-coriander-after-the-rains-the-weather-is-now-playing-the-role-of-a-villain-there-is-a-fear-of-a-gap-in-production-91283025152</link>
+      <guid isPermaLink="false">2d41bc12d1dd5b2e9fdf89917592912724deba32</guid>
+      <category>ahmedabad</category>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>'સ્માર્ટ' અમદાવાદના વિકાસની પોલ ખુલી, 72% રોડ પર ફૂટપાથ નથી, એક વર્ષમાં 203 રાહદારીના મોત</title>
+      <link>https://www.gujaratsamachar.com/news/ahmedabad/smart-ahmedabad-development-poll-revealed-72percent-of-roads-do-not-have-footpaths-203-pedestrian-deaths-in-a-year-82665228389</link>
+      <guid isPermaLink="false">78730682b32cebc456de771b6a190ba1cbd9c2d1</guid>
+      <category>ahmedabad</category>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>કોમનવેલ્થ ગેમ્સ પહેલાં અમદાવાદમાં 10,000 મકાનોનું ડિમોલિશન થશે! ગરીબોના અરમાનોના કાટમાળ પર થશે વિકાસ</title>
       <link>https://www.gujaratsamachar.com/news/ahmedabad/10000-houses-to-be-demolished-in-ahmedabad-before-commonwealth-games-development-to-be-done-on-the-rubble-of-the-aspirations-of-the-poor-62423299942</link>
       <guid isPermaLink="false">f42356fb0e8f69f1658e9a2ace1a81032d2c0bdb</guid>
       <category>ahmedabad</category>
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>ગુજરાતના ધારાસભ્યો પાસે 3024 કરોડની સંપત્તિ, દેશના 129 MLA તો અબજોપતિ, 46% સામે ગુનાઈત કેસ, સરવેમાં ખુલાસો</title>
+      <title>ગુજરાતના ધારાસભ્યો પાસે 3024 કરોડની સંપત્તિ, દેશના 129 MLA તો અબજોપતિ, 46% સામે ગુનાહિત કેસ, સરવેમાં ખુલાસો</title>
       <link>https://www.gujaratsamachar.com/news/gandhinagar/gujarat-mlas-have-assets-worth-rs-3024-crore-129-mlas-of-the-country-are-billionaires-survey-reveals-60991189666</link>
       <guid isPermaLink="false">b15c753f90226f697a7df3e09783a3a8e8e63424</guid>
       <category>gandhinagar</category>
